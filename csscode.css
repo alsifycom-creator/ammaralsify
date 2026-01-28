@@ -1,0 +1,108 @@
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #d4a017;
+    --bg-color: #f4f7f6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth; /* للانتقال السلس */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: #333;
+}
+
+nav {
+    background: var(--primary-color);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 5px 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: 1.1rem;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('1000456835.jpg') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* تصميم الأقسام (المحافظات) */
+section {
+    background: white;
+    margin-bottom: 60px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    padding-bottom: 20px;
+}
+
+section img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 30px;
+}
+
+.content h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    border-bottom: 3px solid var(--accent-color);
+    display: inline-block;
+}
+
+.content p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #444;
+}
+
+footer {
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav ul li { margin: 5px 10px; }
+    nav ul li a { font-size: 0.9rem; }
+    section img { height: 250px; }
+}
